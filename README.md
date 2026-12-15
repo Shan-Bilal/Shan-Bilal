@@ -1,22 +1,19 @@
-# Hi, I'm Shan 👋
+# Cloud & DevOps Engineer
 
-Cloud & DevOps Engineer based in Frankfurt, Germany.
-I work with Azure, Terraform, Kubernetes (AKS) and CI/CD, with a
-background in Privileged Access Management (CyberArk) at Deutsche Börse.
+I build CI/CD pipelines and automate cloud infrastructure. My professional experience includes Azure DevOps, Terraform, Ansible, and deployments to Azure Kubernetes Service (AKS). I also worked with CyberArk for privileged access management at Deutsche Börse.
 
-## What I work with
-- **Cloud:** Azure, AWS
-- **IaC:** Terraform, ARM, Ansible
-- **Containers & CI/CD:** Docker, Kubernetes, Azure DevOps, GitHub Actions
-- **Security:** CyberArk, PAM, secrets management
+## Featured projects
 
-## Projects
-- [azure-aks-terraform-platform](https://github.com/Shan-Bilal/azure-aks-terraform-platform): AKS platform on Azure with Terraform and CI/CD (in progress)
-- [k8s-helm-demo](https://github.com/Shan-Bilal/k8s-helm-demo): Flask app on Kubernetes with a custom Helm chart, ingress, health probes and autoscaling
+- **[Kubernetes & Helm demo](https://github.com/Shan-Bilal/k8s-helm-demo):** A containerized Flask app with a custom Helm chart. GitHub Actions builds the image, deploys it to a temporary kind cluster, and checks both HTTP endpoints.
+- **[AWS VPC & EC2 Auto Scaling](https://github.com/Shan-Bilal/aws-vpc-ec2-terraform):** Terraform modules for networking, an Application Load Balancer, and EC2 Auto Scaling. CI validates the configuration without creating AWS resources.
+- **[Azure network foundation for AKS](https://github.com/Shan-Bilal/azure-aks-terraform-platform):** Terraform for the resource group, virtual network, and dedicated subnet. CI validates the configuration; this project does not deploy an AKS cluster.
 
 ## Certifications
+
+- HashiCorp Certified: Terraform Associate (004)
 - AWS Certified Cloud Practitioner
 - AWS Certified AI Practitioner
 
 ## Contact
-[LinkedIn](https://linkedin.com/in/shan-bilal) · shanbilalkhichi@gmail.com
+
+[LinkedIn](https://linkedin.com/in/shan-bilal)
